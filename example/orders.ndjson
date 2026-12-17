@@ -1,0 +1,8 @@
+{"order_id": "ORD-001", "order_date": "2026-01-01", "region": "Southeast", "amount_cents": 125000}
+{"order_id": "ORD-002", "order_date": "2026-01-02", "region": "South", "amount_cents": 72000}
+{"order_id": "ORD-003", "order_date": "2026-01-02", "region": "Southeast", "amount_cents": 85000}
+{"order_id": "ORD-004", "order_date": "2026-02-01", "region": "Northeast", "amount_cents": 92000}
+{"order_id": "ORD-005", "order_date": "2026-02-02", "region": "South", "amount_cents": 110000}
+{"order_id": "ORD-006", "order_date": "2026-02-03", "region": "Southeast", "amount_cents": 205000}
+{"order_id": "ORD-007", "order_date": "2026-02-04", "region": "Northeast", "amount_cents": 48000}
+{"order_id": "ORD-008", "order_date": "2026-02-05", "region": "South", "amount_cents": 160000}

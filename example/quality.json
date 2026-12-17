@@ -1,0 +1,49 @@
+{
+  "accepted": 8,
+  "rejected": [
+    {
+      "line": 10,
+      "reason": "validation or duplicate key"
+    },
+    {
+      "line": 11,
+      "reason": "validation or duplicate key"
+    },
+    {
+      "line": 12,
+      "reason": "validation or duplicate key"
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "region": "South",
+      "orders": 1,
+      "revenue_cents": 72000
+    },
+    {
+      "month": "2026-01",
+      "region": "Southeast",
+      "orders": 2,
+      "revenue_cents": 210000
+    },
+    {
+      "month": "2026-02",
+      "region": "Northeast",
+      "orders": 2,
+      "revenue_cents": 140000
+    },
+    {
+      "month": "2026-02",
+      "region": "South",
+      "orders": 2,
+      "revenue_cents": 270000
+    },
+    {
+      "month": "2026-02",
+      "region": "Southeast",
+      "orders": 1,
+      "revenue_cents": 205000
+    }
+  ]
+}
